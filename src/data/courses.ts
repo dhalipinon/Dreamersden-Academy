@@ -1,0 +1,143 @@
+export interface Course {
+  id: string;
+  slug: string;
+  title: string;
+  category: string;
+  thumbnail: string;
+  instructor: { name: string; avatar: string };
+  rating: number;
+  reviewCount: number;
+  studentCount: number;
+  price: number;
+  originalPrice?: number;
+  level: "Beginner" | "Intermediate" | "Advanced";
+  durationHours: number;
+  bestseller?: boolean;
+}
+
+export const courses: Course[] = [
+  {
+    id: "1",
+    slug: "complete-react-nextjs-bootcamp",
+    title: "The Complete React & Next.js Bootcamp 2026",
+    category: "Web Development",
+    thumbnail: "/images/courses/course-1.jpg",
+    instructor: { name: "Sarah Chen", avatar: "/images/instructors/instructor-11.jpg" },
+    rating: 4.9,
+    reviewCount: 12480,
+    studentCount: 84200,
+    price: 13.99,
+    originalPrice: 89.99,
+    level: "Intermediate",
+    durationHours: 42,
+    bestseller: true,
+  },
+  {
+    id: "2",
+    slug: "python-for-data-science-and-ml",
+    title: "Python for Data Science & Machine Learning",
+    category: "Data Science",
+    thumbnail: "/images/courses/course-2.jpg",
+    instructor: { name: "Marcus Bello", avatar: "/images/instructors/instructor-12.jpg" },
+    rating: 4.8,
+    reviewCount: 9310,
+    studentCount: 61500,
+    price: 15.99,
+    originalPrice: 94.99,
+    level: "Beginner",
+    durationHours: 38,
+    bestseller: true,
+  },
+  {
+    id: "3",
+    slug: "ui-ux-design-masterclass",
+    title: "UI/UX Design Masterclass: Figma to Portfolio",
+    category: "UI/UX Design",
+    thumbnail: "/images/courses/course-3.jpg",
+    instructor: { name: "Elena Petrova", avatar: "/images/instructors/instructor-13.jpg" },
+    rating: 4.9,
+    reviewCount: 7204,
+    studentCount: 47300,
+    price: 12.99,
+    originalPrice: 79.99,
+    level: "Beginner",
+    durationHours: 29,
+  },
+  {
+    id: "4",
+    slug: "digital-marketing-growth-playbook",
+    title: "Digital Marketing & Growth Hacking Playbook",
+    category: "Digital Marketing",
+    thumbnail: "/images/courses/course-4.jpg",
+    instructor: { name: "James Whitfield", avatar: "/images/instructors/instructor-14.jpg" },
+    rating: 4.7,
+    reviewCount: 5120,
+    studentCount: 38900,
+    price: 11.99,
+    originalPrice: 69.99,
+    level: "Intermediate",
+    durationHours: 24,
+  },
+  {
+    id: "5",
+    slug: "aws-devops-cloud-architect",
+    title: "AWS DevOps & Cloud Architect Certification Prep",
+    category: "Cloud & DevOps",
+    thumbnail: "/images/courses/course-5.jpg",
+    instructor: { name: "Aisha Rahman", avatar: "/images/instructors/instructor-15.jpg" },
+    rating: 4.8,
+    reviewCount: 6830,
+    studentCount: 52100,
+    price: 16.99,
+    originalPrice: 99.99,
+    level: "Advanced",
+    durationHours: 45,
+    bestseller: true,
+  },
+  {
+    id: "6",
+    slug: "deep-learning-llms-applied-ai",
+    title: "Deep Learning & LLMs: Applied AI Engineering",
+    category: "AI & Machine Learning",
+    thumbnail: "/images/courses/course-6.jpg",
+    instructor: { name: "David Kim", avatar: "/images/instructors/instructor-16.jpg" },
+    rating: 4.9,
+    reviewCount: 8410,
+    studentCount: 71800,
+    price: 17.99,
+    originalPrice: 109.99,
+    level: "Advanced",
+    durationHours: 51,
+    bestseller: true,
+  },
+  {
+    id: "7",
+    slug: "flutter-mobile-app-development",
+    title: "Flutter & Dart: Build iOS and Android Apps",
+    category: "Mobile Development",
+    thumbnail: "/images/courses/course-7.jpg",
+    instructor: { name: "Sarah Chen", avatar: "/images/instructors/instructor-11.jpg" },
+    rating: 4.7,
+    reviewCount: 3980,
+    studentCount: 29600,
+    price: 13.99,
+    originalPrice: 84.99,
+    level: "Intermediate",
+    durationHours: 33,
+  },
+  {
+    id: "8",
+    slug: "product-management-fundamentals",
+    title: "Product Management Fundamentals for Tech Teams",
+    category: "Business",
+    thumbnail: "/images/courses/course-8.jpg",
+    instructor: { name: "James Whitfield", avatar: "/images/instructors/instructor-14.jpg" },
+    rating: 4.6,
+    reviewCount: 2870,
+    studentCount: 21400,
+    price: 12.99,
+    originalPrice: 74.99,
+    level: "Beginner",
+    durationHours: 19,
+  },
+];
